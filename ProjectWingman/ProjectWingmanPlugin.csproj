@@ -34,7 +34,7 @@
 
   <ItemGroup>
     <Reference Include="YawGLAPI">
-      <HintPath>C:\Applications\YawVR\GameEngine2.7\YawGLAPI.dll</HintPath>
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\YawVR GameLink\YawGLAPI.dll</HintPath>
     </Reference>
   </ItemGroup>
 
